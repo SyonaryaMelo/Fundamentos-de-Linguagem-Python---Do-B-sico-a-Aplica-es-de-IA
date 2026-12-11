@@ -1,0 +1,9 @@
+# Ambiente virtual e cache
+.venv/
+__pycache__/
+
+# Arquivos que não devem ir para o GitHub
+.env
+criacao_keys_IA.txt
+requirements.txt
+robo-advisory.png
