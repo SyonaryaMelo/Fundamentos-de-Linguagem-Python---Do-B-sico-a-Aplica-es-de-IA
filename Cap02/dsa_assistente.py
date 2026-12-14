@@ -74,7 +74,7 @@ with st.sidebar:
     st.link_button("✉️ E-mail Para o Suporte DSA no Caso de Dúvidas", "mailto:suporte@datascienceacademy.com.br")
 
 # Título principal do app
-st.title("Data Science Academy - Syo AI Coder")
+st.title(" Syo AI Coder")
 
 # Subtítulo adicional
 st.title("Assistente Pessoal de Python para Engenharia e Ciência de Dados 🐍")
